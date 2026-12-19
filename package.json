@@ -1,0 +1,29 @@
+{
+  "name": "مختبر-الأسرة",
+  "productName": "مختبر الأسرة",
+  "version": "1.0.0",
+  "description": "مختبر الأسرة - Built with HTML to EXE Studio",
+  "author": "المطور الذكي",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win"
+  },
+  "build": {
+    "appId": "com.smartstudio.مختبر-الأسرة",
+    "productName": "مختبر الأسرة",
+    "win": {
+      "target": [
+        "nsis"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  },
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1"
+  }
+}
